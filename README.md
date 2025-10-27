@@ -1,2 +1,3 @@
-# -Mood-Based-Song-and-Movie-Recommendation-System
-This project uses sentiment analysis to recommend songs and movies based on user mood.   Built with Python in Google Colab using NLP libraries like TextBlob and Pandas.
+# Signature-Verification-ML
+
+A machine learning-based system for offline signature verification using image processing and deep learning. Detects forged signatures with accuracy.
